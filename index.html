@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Local Greenz Market — Clean Wellness. Honest Food. Nairobi.</title>
+  <meta name="description" content="Nairobi's clean wellness destination. Fresh local produce, cold-pressed juices, honest groceries. No artificial additives. Order via WhatsApp." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Jost:wght@200;300;400;500;600&family=Cormorant:ital,wght@0,300;1,300;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+
+  <!-- ════════════════════ NAV ════════════════════ -->
+  <header class="header" id="header">
+    <div class="header__inner">
+
+      <a href="#" class="logo">
+        <div class="logo__img-wrap">
+          <img src="images/logo.png" alt="Local Greenz" class="logo__img"
+               onerror="this.closest('.logo__img-wrap').style.display='none'">
+        </div>
+       <!-- <div class="logo__wordmark">
+          <span class="logo__local">Local</span>
+          <span class="logo__greenz">Greenz</span>
+          <span class="logo__market">Market</span>
+        </div>-->
+      </a>
+
+      <nav class="nav">
+        <a href="#philosophy">Story</a>
+        <a href="#essentials">Products</a>
+        <a href="#community">Reviews</a>
+        <a href="#circle">Join</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="https://localgreenzmarket.com/" class="btn-shop" target="_blank" rel="noopener">
+          <span>Shop Now</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+        <a href="https://wa.me/254113352048?text=Hi%20Local%20Greenz!%20I%27d%20like%20to%20order." class="btn-wa" target="_blank" rel="noopener" aria-label="Order on WhatsApp">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Order
+        </a>
+      </div>
+
+      <button class="burger" id="burger" aria-label="Toggle menu">
+        <span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile drawer -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#philosophy">Story</a>
+      <a href="#essentials">Products</a>
+      <a href="#community">Reviews</a>
+      <a href="#circle">Join the Circle</a>
+      <div class="mobile-menu__actions">
+        <a href="https://localgreenzmarket.com/" class="btn-shop btn-shop--full" target="_blank">Shop on Shopify →</a>
+        <a href="https://wa.me/254113352048?text=Hi%20Local%20Greenz!%20I%27d%20like%20to%20order." class="btn-wa-full" target="_blank">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp Order
+        </a>
+      </div>
+    </div>
+  </header>
+
+
+  <!-- ════════════════════ HERO ════════════════════ -->
+  <section class="hero">
+    <!-- Organic background shapes -->
+    <div class="hero__canvas" aria-hidden="true">
+      <div class="blob blob--1"></div>
+      <div class="blob blob--2"></div>
+      <div class="blob blob--3"></div>
+      <div class="grain"></div>
+    </div>
+
+    <div class="hero__body">
+      <div class="hero__kicker">
+        <span class="kicker__pulse"></span>
+        Nairobi's Clean Wellness Market
+      </div>
+
+      <h1 class="hero__h1">
+        <span class="h1__line h1__line--1"><em>This is</em></span>
+        <span class="h1__line h1__line--2">Clean</span>
+        <span class="h1__line h1__line--3">Wellness.</span>
+      </h1>
+
+      <p class="hero__lead">
+        Sometimes the simplest ingredients are the most powerful.<br>
+        <span class="hero__lead--muted">No artificial additives. No preservatives. Just real food.</span>
+      </p>
+
+      <div class="hero__ctas">
+        <a href="https://wa.me/254113352048?text=Hi%20Local%20Greenz!%20I%27d%20like%20to%20place%20an%20order." 
+           class="cta-primary" target="_blank" rel="noopener">
+          <span class="cta-primary__icon">
+            <svg width="20" height="20" fill="white" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </span>
+          <span class="cta-primary__text">
+            <strong>Order via WhatsApp</strong>
+            <small>Fast reply · Mon–Sat 7am–7pm</small>
+          </span>
+        </a>
+
+        <a href="https://localgreenzmarket.com/" class="cta-secondary" target="_blank" rel="noopener">
+          Browse the Shop
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+      </div>
+
+      <div class="trust-row">
+        <div class="trust-badge">
+          <span>🌿</span> No Additives
+        </div>
+        <div class="trust-badge">
+          <span>🥬</span> Local Farmers
+        </div>
+        <div class="trust-badge">
+          <span>🧃</span> Cold-Pressed
+        </div>
+        <div class="trust-badge">
+          <span>🚚</span> Nairobi Delivery
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero visual panel -->
+    <div class="hero__panel" aria-hidden="true">
+      <div class="panel__card panel__card--main">
+        <div class="panel__card-emoji">🥬</div>
+        <div class="panel__card-label">Mixed Greens Bundle</div>
+        <div class="panel__card-sub">Sourced this morning</div>
+      </div>
+      <div class="panel__card panel__card--juice">
+        <div class="panel__card-emoji">🧃</div>
+        <div class="panel__card-label">Greenz Signature Press</div>
+        <div class="panel__card-sub">Cold-pressed daily</div>
+      </div>
+      <div class="panel__card panel__card--saver">
+        <div class="panel__card-emoji">🛍️</div>
+        <div class="panel__card-label">Greenz Saver Bag</div>
+        <div class="panel__card-sub">Best value pick</div>
+      </div>
+      <div class="panel__wa-nudge">
+        <span>💬 Just WhatsApp us to order</span>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════ TICKER ════════════════════ -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__tape">
+      <span>Clean Label Foods</span><b>✦</b>
+      <span>Fresh Local Produce</span><b>✦</b>
+      <span>Cold-Pressed Juices</span><b>✦</b>
+      <span>No Preservatives</span><b>✦</b>
+      <span>Greenz Saver Bags</span><b>✦</b>
+      <span>Honest Sourcing</span><b>✦</b>
+      <span>Carbon-Aware Delivery</span><b>✦</b>
+      <span>Wellness Staples</span><b>✦</b>
+      <!-- Duplicate for seamless loop -->
+      <span>Clean Label Foods</span><b>✦</b>
+      <span>Fresh Local Produce</span><b>✦</b>
+      <span>Cold-Pressed Juices</span><b>✦</b>
+      <span>No Preservatives</span><b>✦</b>
+      <span>Greenz Saver Bags</span><b>✦</b>
+      <span>Honest Sourcing</span><b>✦</b>
+      <span>Carbon-Aware Delivery</span><b>✦</b>
+      <span>Wellness Staples</span><b>✦</b>
+    </div>
+  </div>
+
+
+  <!-- ════════════════════ PHILOSOPHY ════════════════════ -->
+  <section class="section philosophy" id="philosophy">
+    <div class="section__inner">
+
+      <div class="philosophy__left">
+        <div class="eyebrow">Our Belief</div>
+        <h2 class="section-h2">
+          Growing<br><em>starts here.</em>
+        </h2>
+        <div class="philosophy__deco" aria-hidden="true">
+          <div class="deco-ring deco-ring--1"></div>
+          <div class="deco-ring deco-ring--2"></div>
+          <div class="deco-leaf">🌿</div>
+        </div>
+      </div>
+
+      <div class="philosophy__right">
+        <p class="philosophy__intro">
+          Wellness begins at the core — before the juices, before the produce aisle, before the delivery. It begins with a single decision.
+        </p>
+
+        <div class="nopes">
+          <div class="nope">
+            <div class="nope__x">✕</div>
+            <div class="nope__text">
+              <strong>No artificial additives</strong>
+              <span>We reject shortcuts. Every product earns its place through purity.</span>
+            </div>
+          </div>
+          <div class="nope">
+            <div class="nope__x">✕</div>
+            <div class="nope__text">
+              <strong>No preservatives</strong>
+              <span>Real food doesn't need to last forever. Freshness is the point.</span>
+            </div>
+          </div>
+          <div class="nope">
+            <div class="nope__x">✕</div>
+            <div class="nope__text">
+              <strong>No unnecessary processing</strong>
+              <span>Cold-pressed without compromise. Sourced without shortcuts.</span>
+            </div>
+          </div>
+        </div>
+
+        <blockquote class="pullquote">
+          "Because what's real doesn't need enhancement.<br>It's already enough."
+        </blockquote>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ════════════════════ HARMONY ════════════════════ -->
+  <section class="harmony">
+    <div class="harmony__inner">
+      <div class="harmony__noise" aria-hidden="true">
+        <span>Superfoods</span>
+        <span>Miracle Powders</span>
+        <span>Detox Promises</span>
+        <span>Trending Hype</span>
+        <span>Quick Fixes</span>
+      </div>
+      <div class="harmony__message">
+        <div class="eyebrow eyebrow--gold">In Tune</div>
+        <h2 class="harmony__h2">
+          We don't shout.<br><em>We simplify.</em>
+        </h2>
+        <p>Fresh produce. Cold-pressed juices. Clean groceries.<br>No hype. Just harmony.</p>
+        <div class="harmony__line"></div>
+        <p class="harmony__coda"><em>"When the noise fades, what remains is simple: food that feels good."</em></p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════ ESSENTIALS ════════════════════ -->
+  <section class="section essentials" id="essentials">
+    <div class="section__inner section__inner--col">
+      <div class="essentials__head">
+        <div class="eyebrow">What We Stock</div>
+        <h2 class="section-h2">Our <em>Essentials</em></h2>
+        <p class="essentials__sub">These aren't categories. They're commitments.</p>
+      </div>
+
+      <div class="essentials__grid">
+
+        <a href="https://localgreenzmarket.com//collections/produce" class="ess-card" target="_blank">
+          <div class="ess-card__glow"></div>
+          <div class="ess-card__icon">🥦</div>
+          <h3>Fresh Local Produce</h3>
+          <p>Sourced daily from farmers who care about quality and responsibility.</p>
+          <div class="ess-card__cta">
+            <span>Shop on Shopify</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </a>
+
+        <a href="https://localgreenzmarket.com//collections/juices" class="ess-card ess-card--gold" target="_blank">
+          <div class="ess-card__glow"></div>
+          <div class="ess-card__icon">🧃</div>
+          <h3>Cold-Pressed Juices</h3>
+          <p>Crafted fresh daily. Nutrients intact. No shortcuts, no concentrates.</p>
+          <div class="ess-card__cta">
+            <span>Shop on Shopify</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </a>
+
+        <a href="https://localgreenzmarket.com//collections/clean-label" class="ess-card" target="_blank">
+          <div class="ess-card__glow"></div>
+          <div class="ess-card__icon">🏷️</div>
+          <h3>Clean Label Foods</h3>
+          <p>Nothing artificial. Nothing hidden. Just ingredients you trust.</p>
+          <div class="ess-card__cta">
+            <span>Shop on Shopify</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </a>
+
+        <a href="https://localgreenzmarket.com//collections/wellness" class="ess-card ess-card--dark" target="_blank">
+          <div class="ess-card__glow"></div>
+          <div class="ess-card__icon">💚</div>
+          <h3>Everyday Wellness Staples</h3>
+          <p>Smoothies, shots, pantry essentials — uncomplicated and honest.</p>
+          <div class="ess-card__cta">
+            <span>Shop on Shopify</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </a>
+
+      </div>
+
+      <div class="essentials__shopify-banner">
+        <span>🛒 Full catalogue available on our Shopify store</span>
+        <a href="https://localgreenzmarket.com/" target="_blank" class="shopify-link">
+          Browse all products
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════ SAVER BAG FEATURE ════════════════════ -->
+  <section class="saverbag">
+    <div class="saverbag__inner">
+      <div class="saverbag__left">
+        <div class="eyebrow">Zero Waste</div>
+        <h2 class="section-h2 section-h2--light">
+          The Greenz<br><em>Saver Bag</em>
+        </h2>
+        <p class="saverbag__body">
+          Surplus premium produce, curated weekly. Pay less, waste nothing. Value worth <strong>KES 2,000+</strong> for a fraction of the price.
+        </p>
+        <a href="https://wa.me/254113352048?text=Hi%20Local%20Greenz!%20I%27d%20like%20to%20order%20a%20Greenz%20Saver%20Bag%20please!" 
+           class="wa-order-btn" target="_blank" rel="noopener">
+          <svg width="18" height="18" fill="white" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Order a Saver Bag
+        </a>
+      </div>
+      <div class="saverbag__right" aria-hidden="true">
+        <div class="bag-visual">
+          <div class="bag-tag">Best Value</div>
+          <div class="bag-emoji">🛍️</div>
+          <div class="bag-items">
+            <span>🥦</span><span>🥕</span><span>🍅</span>
+            <span>🥬</span><span>🫑</span><span>🍋</span>
+          </div>
+          <div class="bag-price">
+            <span class="bag-price__was">KES 2,000+</span>
+            <span class="bag-price__now">KES 1,200</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════ COMMUNITY ════════════════════ -->
+  <section class="section community" id="community">
+    <div class="section__inner section__inner--col">
+
+      <div class="community__head">
+        <div class="eyebrow">Why Nairobi Chooses Greenz</div>
+        <h2 class="section-h2">
+          Not because we're trendy.<br><em>Because we're consistent.</em>
+        </h2>
+      </div>
+
+      <div class="reviews">
+
+        <div class="review">
+          <div class="review__stars">★★★★★</div>
+          <p>"Local Greenz changed how I think about grocery shopping. Everything is so clean — I actually read labels now."</p>
+          <div class="review__author">
+            <div class="review__av review__av--green">S</div>
+            <div>
+              <strong>Sarah M.</strong>
+              <span>Westlands, Nairobi</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review">
+          <div class="review__stars">★★★★★</div>
+          <p>"The cold-pressed juices are the real deal. I order weekly — nothing else in Nairobi compares."</p>
+          <div class="review__author">
+            <div class="review__av review__av--gold">J</div>
+            <div>
+              <strong>James K.</strong>
+              <span>Karen, Nairobi</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review">
+          <div class="review__stars">★★★★★</div>
+          <p>"The Saver Bags are brilliant. Fresh produce, zero waste, great prices. I'm a loyal customer for life."</p>
+          <div class="review__author">
+            <div class="review__av review__av--sage">A</div>
+            <div>
+              <strong>Amina W.</strong>
+              <span>Kilimani, Nairobi</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="community__cta">
+        <p>We don't build customers. We build community.</p>
+        <a href="https://wa.me/254113352048?text=Hi%20Local%20Greenz!%20I%27d%20like%20to%20join%20your%20community%20and%20start%20ordering." 
+           class="wa-order-btn wa-order-btn--outline" target="_blank" rel="noopener">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Start Ordering Today
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════ CIRCLE / EMAIL ════════════════════ -->
+  <section class="circle-section" id="circle">
+    <div class="circle-section__rings" aria-hidden="true">
+      <div class="cring cring--1"></div>
+      <div class="cring cring--2"></div>
+      <div class="cring cring--3"></div>
+    </div>
+    <div class="circle-section__body">
+      <div class="eyebrow eyebrow--gold">🌿 Feel Good. Save More.</div>
+      <h2 class="circle-section__h2">Join the<br><em>Greenz Circle</em></h2>
+      <p class="circle-section__sub">Not a promotion. An invitation.</p>
+
+      <div class="circle-perks">
+        <div class="circle-perk">
+          <span class="circle-perk__icon">%</span>
+          <span>10% off your first order (min. KES 1,000)</span>
+        </div>
+        <div class="circle-perk">
+          <span class="circle-perk__icon">🚚</span>
+          <span>Free delivery on orders above KES 5,000</span>
+        </div>
+        <div class="circle-perk">
+          <span class="circle-perk__icon">💬</span>
+          <span>Weekly WhatsApp drops — clean food picks</span>
+        </div>
+      </div>
+
+      <form class="circle-form" id="circleForm" novalidate>
+        <input type="email" class="circle-form__input" placeholder="Your email address" required />
+        <button type="submit" class="circle-form__btn">Join Free</button>
+      </form>
+      <p class="circle-form__note">No spam. Just clean food news.</p>
+
+      <div class="circle-wa-alt">
+        <span>Prefer WhatsApp?</span>
+        <a href="https://wa.me/254113352048?text=Hi!%20I%27d%20like%20to%20join%20the%20Greenz%20Circle%20and%20get%2010%25%20off%20my%20first%20order." target="_blank">
+          Join via WhatsApp instead →
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════ FINAL CTA ════════════════════ -->
+  <section class="finalcta">
+    <div class="finalcta__inner">
+      <div class="finalcta__stamp" aria-hidden="true">GREENZ</div>
+      <div class="eyebrow eyebrow--light">Welcome to the Greenz Side</div>
+      <h2 class="finalcta__h2">
+        Rooted in Health.<br><em>Grown for You.</em>
+      </h2>
+      <p class="finalcta__body">
+        Where your glow-up begins in the produce aisle.<br>
+        Where labels are short. Ingredients are honest.<br>
+        And wellness is simplified.
+      </p>
+      <p class="finalcta__manifesto">
+        No fake stuff &nbsp;·&nbsp; No noise &nbsp;·&nbsp; Just clean.
+      </p>
+
+      <div class="finalcta__ctas">
+        <a href="https://wa.me/254113352048?text=Hi%20Local%20Greenz!%20I%27d%20like%20to%20place%20my%20first%20order." 
+           class="wa-order-btn wa-order-btn--lg" target="_blank" rel="noopener">
+          <svg width="20" height="20" fill="white" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Order via WhatsApp
+        </a>
+        <a href="https://localgreenzmarket.com/" class="shopify-btn-lg" target="_blank" rel="noopener">
+          Shop on Shopify
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════ FOOTER ════════════════════ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <div class="footer__wordmark">
+          <span class="footer__local">Local</span>
+          <span class="footer__greenz">Greenz</span>
+          <span class="footer__market">Market</span>
+        </div>
+        <p>Clean wellness. Honest food.<br>Nairobi's home for real ingredients.</p>
+        <div class="footer__social">
+          <a href="https://wa.me/254113352048" aria-label="WhatsApp" target="_blank">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__links">
+        <div>
+          <h4>Shop</h4>
+          <a href="https://localgreenzmarket.com//collections/produce" target="_blank">Fresh Produce</a>
+          <a href="https://localgreenzmarket.com//collections/juices" target="_blank">Cold-Pressed Juices</a>
+          <a href="https://localgreenzmarket.com//collections/clean-label" target="_blank">Clean Label</a>
+          <a href="https://localgreenzmarket.com//collections/wellness" target="_blank">Wellness Staples</a>
+          <a href="https://localgreenzmarket.com//collections/saver" target="_blank">Greenz Saver Bags</a>
+        </div>
+        <div>
+          <h4>Order</h4>
+          <a href="https://wa.me/254113352048" target="_blank">WhatsApp Us</a>
+          <a href="https://localgreenzmarket.com/" target="_blank">Shopify Store</a>
+          <a href="#circle">Join Greenz Circle</a>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <a href="#philosophy">Our Story</a>
+          <a href="#community">Reviews</a>
+          <a href="mailto:hello@localgreenz.co.ke">Email Us</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bar">
+      <span>© 2025 Local Greenz Market. Rooted in Nairobi.</span>
+      <span>Free delivery on orders above KES 5,000</span>
+    </div>
+  </footer>
+
+
+  <!-- ════════ Floating WhatsApp ════════ -->
+  <a href="https://wa.me/254113352048?text=Hi%20Local%20Greenz!%20I%27d%20like%20to%20order."
+     class="wa-float" target="_blank" rel="noopener" aria-label="Order via WhatsApp" id="waFloat">
+    <svg width="26" height="26" fill="white" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="wa-float__label">Order Now</span>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

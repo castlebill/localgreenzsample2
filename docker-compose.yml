@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  localgreenz:
+    build: .
+    container_name: localgreenz
+    ports:
+      - "80:80"       # http://localhost
+      - "8080:80"     # http://localhost:8080 (dev alternative)
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+networks:
+  default:
+    name: localgreenz
